@@ -1,6 +1,6 @@
 ---
 import { Image } from "astro:assets";
-import { SITE_URL } from "../consts";
+import { ANDROID_STORE_URL, IOS_STORE_URL, SITE_URL } from "../consts";
 import { getTranslations } from "../i18n";
 import PromoCodeClaim from "../components/PromoCodeClaim.astro";
 import InnerLayout from "../layouts/InnerLayout.astro";
@@ -13,8 +13,8 @@ const description =
     "Get a free Kakeibo promo code for iOS or Android and send feedback.";
 const promoEndpoint = "https://kakeibot.palpspi.duckdns.org/promo-code";
 const supportEmail = "pablo@getkakeibo.com";
-const iosStoreUrl = "https://apps.apple.com/us/app/kakeibo-budget-mindfully/id6757003812";
-const androidStoreUrl = "https://play.google.com/store/apps/details?id=dev.palpfiction.kakeibo";
+const iosStoreUrl = IOS_STORE_URL;
+const androidStoreUrl = ANDROID_STORE_URL;
 ---
 
 <InnerLayout

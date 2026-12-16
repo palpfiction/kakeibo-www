@@ -2,6 +2,7 @@
 import type { GetStaticPaths } from "astro";
 import { locales, getTranslations, type Locale } from "../../i18n";
 import InnerLayout from "../../layouts/InnerLayout.astro";
+import { ANDROID_STORE_URL, IOS_STORE_URL } from "../../consts";
 
 export const getStaticPaths: GetStaticPaths = () => {
     return locales.map((locale) => ({
@@ -109,11 +110,11 @@ const jsonLd = {
         </div>
 
         <p class="stores">
-            <a href="https://apps.apple.com/us/app/kakeibo-budget-mindfully/id6757003812">
+            <a href={IOS_STORE_URL}>
                 App Store
             </a>
             <span>·</span>
-            <a href="https://play.google.com/store/apps/details?id=dev.palpfiction.kakeibo">
+            <a href={ANDROID_STORE_URL}>
                 Google Play
             </a>
             <span>·</span>

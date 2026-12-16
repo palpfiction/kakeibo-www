@@ -1,6 +1,6 @@
 ---
 import type { Locale, Translations } from "../i18n";
-import { SITE_URL } from "../consts";
+import { IOS_APP_ID, SITE_URL } from "../consts";
 import LanguageSwitcher from "../components/LanguageSwitcher.astro";
 import PageHeader from "../components/PageHeader.astro";
 import PageFooter from "../components/PageFooter.astro";
@@ -81,6 +81,7 @@ const jsonLdItems = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="icon" type="image/x-icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+        <meta name="apple-itunes-app" content={`app-id=${IOS_APP_ID}`} />
         <link rel="canonical" href={canonicalUrl} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
