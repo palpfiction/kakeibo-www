@@ -19,7 +19,7 @@ const pr = t.pricing;
 
         <div class="pricing-contrast fade-in">
             <div class="pricing-contrast-item negative">
-                <h4>{pr.subscriptions.title}</h4>
+                <h3>{pr.subscriptions.title}</h3>
                 <ul>
                     {pr.subscriptions.items.map((item: string) => <li>{item}</li>)}
                 </ul>
@@ -28,7 +28,7 @@ const pr = t.pricing;
                 <span>{pr.vs}</span>
             </div>
             <div class="pricing-contrast-item positive">
-                <h4>{pr.kakeibo.title}</h4>
+                <h3>{pr.kakeibo.title}</h3>
                 <ul>
                     {pr.kakeibo.items.map((item: string) => <li>{item}</li>)}
                 </ul>
@@ -67,17 +67,17 @@ const pr = t.pricing;
         border: 1px solid rgba(6, 214, 160, 0.15);
     }
 
-    .pricing-contrast-item h4 {
+    .pricing-contrast-item h3 {
         font-size: 1rem;
         font-weight: 700;
         margin-bottom: var(--space-md);
     }
 
-    .pricing-contrast-item.negative h4 {
+    .pricing-contrast-item.negative h3 {
         color: var(--red);
     }
 
-    .pricing-contrast-item.positive h4 {
+    .pricing-contrast-item.positive h3 {
         color: var(--green);
     }
 

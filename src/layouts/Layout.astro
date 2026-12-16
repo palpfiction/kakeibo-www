@@ -1,6 +1,11 @@
 ---
 import type { Locale, Translations } from "../i18n";
-import { IOS_APP_ID, SITE_URL } from "../consts";
+import {
+    ANDROID_STORE_URL,
+    IOS_APP_ID,
+    IOS_STORE_URL,
+    SITE_URL,
+} from "../consts";
 import LanguageSwitcher from "../components/LanguageSwitcher.astro";
 
 interface Props {
@@ -36,6 +41,9 @@ const jsonLd = {
         "CSV and SQLite export",
     ],
     screenshot: `${SITE_URL}/screenshots/${locale}/main.png`,
+    downloadUrl: IOS_STORE_URL,
+    installUrl: ANDROID_STORE_URL,
+    sameAs: [IOS_STORE_URL, ANDROID_STORE_URL],
     inLanguage: locale === "en" ? "en-US" : "es-ES",
 };
 ---
